@@ -1,5 +1,5 @@
 # Pinned to deliberately OLD, known-vulnerable versions so the SCA scan finds CVEs.
-requests==2.19.1
+requests==2.32.4
 PyYAML==5.1
 Flask==0.12.2
 Jinja2==2.10
